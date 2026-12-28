@@ -1,0 +1,85 @@
+name: NBA tracker daily update
+on:
+  schedule:
+    - cron: "52 11 * * *"   # 6:52 am New York in winter, 7:52 am in summer
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (do not save the page)"
+        type: boolean
+        default: true
+      replay_week:
+        description: "Dry run only: rewrite the opinion entry from this many entries back (0 = no)"
+        type: string
+        default: "0"
+      recap_model:
+        description: "Try another model for the recap (OpenRouter ID)"
+        type: string
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+concurrency: nba-tracker
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      pages: ${{ steps.pages.outputs.on }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Update
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+          REPLAY: --replay=${{ inputs.replay_week || '0' }}
+          RECAP_MODELS: ${{ inputs.recap_model }}
+        run: python update.py $DRY $REPLAY
+      - name: Show the recap on the run page
+        run: cat recap.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Save the page
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "nba-tracker"
+          git config user.email "actions@users.noreply.github.com"
+          git add site/index.html recap.md
+          git diff --cached --quiet || git commit -m "Daily update $(TZ=America/New_York date +%F)"
+          git push
+      - name: Send the recap (as a comment on the "Daily recap" issue)
+        if: ${{ !inputs.dry_run }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          n=$(gh issue list --search "Daily recap in:title" --json number --jq '.[0].number')
+          if [ -z "$n" ]; then
+            gh issue create --title "Daily recap" --body-file recap.md --assignee "$GITHUB_REPOSITORY_OWNER"
+          else
+            gh issue comment "$n" --body-file recap.md
+          fi
+      - name: Is GitHub Pages switched on?
+        id: pages
+        if: ${{ !inputs.dry_run }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api "repos/$GITHUB_REPOSITORY/pages" >/dev/null 2>&1; then echo "on=yes" >> "$GITHUB_OUTPUT"; fi
+      - name: Package the website
+        if: ${{ steps.pages.outputs.on == 'yes' }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  publish:
+    needs: update
+    if: ${{ needs.update.outputs.pages == 'yes' }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
