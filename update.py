@@ -1,6 +1,6 @@
 """Daily NBA tracker update. Plain code does the numbers; an open model only writes the words.
 
-  python update.py             update site/index.html and write recap.md
+  python update.py             update index.html and write recap.md
   python update.py --dry-run   do everything except save the page
   python update.py --dry-run --replay=2   also rewrite the opinion entry from 2 entries back, to compare
 """
@@ -8,7 +8,7 @@ import json, os, re, sys, unicodedata
 from datetime import date, datetime, timedelta
 import espn, writer
 
-PAGE = "site/index.html"
+PAGE = "index.html"
 MY_TEAMS = ["NYK", "PHI", "MIN", "MIA"]
 
 

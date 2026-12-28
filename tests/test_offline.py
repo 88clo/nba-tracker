@@ -35,7 +35,7 @@ srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Fake); threading.Thread(
 os.environ.update(LLM_BASE_URL=f"http://127.0.0.1:{srv.server_port}/v1", LLM_API_KEY="x")
 import espn, update, writer
 
-real = open("site/index.html", encoding="utf-8").read()
+real = open("index.html", encoding="utf-8").read()
 T0 = update.load(real, "TEAMS"); NOW = {t["abbr"]: t for t in T0}
 assert update.store(real, "TEAMS", T0) == real, "round trip changes the page"
 

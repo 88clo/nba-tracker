@@ -12,7 +12,7 @@ Plain code updates scores, records, ranks, odds and player averages. An open mod
 The recap arrives as a comment on an issue called "Daily recap", which GitHub emails you or sends to its phone app.
 
 ## Where the page lives
-GitHub Pages. In the repo: Settings > Pages > Source: **GitHub Actions**. Every daily run then publishes `site/`. Until Pages is on, that step is skipped.
+https://88clo.github.io/nba-tracker/ (GitHub Pages, publishing from the `main` branch, root folder). Every time the daily run saves `index.html`, GitHub republishes the site.
 
 ## Change models
 Edit the two lines at the top of `writer.py`, or set `RECAP_MODELS` / `WEEKLY_MODELS` in the workflow. The first model is used; the rest are fallbacks.
