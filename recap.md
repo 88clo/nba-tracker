@@ -1,14 +1,9 @@
-**New York Knicks** beat Brooklyn 115-106 at home on Dec 27. They are 16-16, seventh in the East. In their last 10 they are 4-6 and outscored by 0.7 per game; in games decided by five or less they are 4-7.
-
-**Philadelphia 76ers** beat Sacramento 128-85 away on Dec 29 behind Dominick Barlow's 22 points. They are 22-11, second in the East, winners of three straight, and 7-0 in close games.
-
-**Minnesota Timberwolves** beat Denver 113-101 away on Dec 28. They are 22-12, fourth in the West, averaging a plus-6.6 margin.
-
-**Miami Heat** lost to Dallas 115-99 away on Dec 29; Cooper Flagg scored 39. Miami is 20-13, third in the East, losers of four straight.
-
-**Elsewhere**: Atlanta beat Chicago 112-111 and moved from fifth to fourth; Chicago dropped to 12th.
-
-**Today**: Philadelphia at Phoenix, 9:00 p.m., Phoenix 57% to win. New York at Utah, 9:00 p.m., Utah 36% to win. Minnesota and Miami have no games.
+- **Knicks** beat Utah 115-111 on the road Wednesday, 17-16, 7th in the East. OG Anunoby scored 25. New York has won 2 straight and is 5-7 in games decided by 5 or less.
+- **76ers** lost at Phoenix 123-117, 22-12, 2nd in the East. Jaylen Brown matched Devin Booker with 36. Philadelphia is 4-6 in its last 10.
+- **Timberwolves** beat Denver 113-101 away on Dec 28, 22-12, 4th in the West. Their last 10 is 4-6.
+- **Heat** lost at Dallas 115-99 on Dec 29, 20-13, 3rd in the East. Miami has lost 4 straight, and its last 10 carries a minus-6.8 average margin.
+- **Elsewhere**: Golden State beat Houston 106-105, by 1. Detroit moved ahead of Atlanta, 5 to 4 in the East.
+- **Today**: Minnesota-Denver, 4:00p, Minnesota 47% to win. Miami at Oklahoma City, 8:00p, Oklahoma City 54%. New York at Phoenix, 9:00p, Phoenix 45%. Philadelphia has no game.
 
 ---
-_Recap: qwen/qwen4-35b-a3b, 1 steps, 0 drafts rejected, $0.0002_
+_Recap: qwen/qwen4-35b-a3b, 2 steps, 0 drafts rejected, $0.0002_
