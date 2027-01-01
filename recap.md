@@ -1,9 +1,9 @@
-- **Knicks** beat Utah 115-111 on the road Wednesday, 17-16, 7th in the East. OG Anunoby scored 25. New York has won 2 straight and is 5-7 in games decided by 5 or less.
-- **76ers** lost at Phoenix 123-117, 22-12, 2nd in the East. Jaylen Brown matched Devin Booker with 36. Philadelphia is 4-6 in its last 10.
-- **Timberwolves** beat Denver 113-101 away on Dec 28, 22-12, 4th in the West. Their last 10 is 4-6.
-- **Heat** lost at Dallas 115-99 on Dec 29, 20-13, 3rd in the East. Miami has lost 4 straight, and its last 10 carries a minus-6.8 average margin.
-- **Elsewhere**: Golden State beat Houston 106-105, by 1. Detroit moved ahead of Atlanta, 5 to 4 in the East.
-- **Today**: Minnesota-Denver, 4:00p, Minnesota 47% to win. Miami at Oklahoma City, 8:00p, Oklahoma City 54%. New York at Phoenix, 9:00p, Phoenix 45%. Philadelphia has no game.
+- **New York Knicks**: lost 121-102 at Phoenix on Thursday Dec 31. Record 17-17, 7th in the East. Karl-Anthony Towns had 24 points; Devin Booker had 37. Last 10: 4-6.
+- **Philadelphia 76ers**: lost 123-117 at Phoenix on Dec 30. Record 22-12, 2nd in the East. They are 7-0 in games decided by five or less. Last 10: 4-6.
+- **Minnesota Timberwolves**: lost 123-114 at home to Denver on Dec 31. Record 22-13, 5th in the West, down from 4th. LaMelo Ball scored 23, Jamal Murray 32.
+- **Miami Heat**: lost 114-109 at Oklahoma City on Dec 31, their fifth straight loss. Record 20-14, 5th in the East, down from 3rd. Giannis Antetokounmpo had 27, Shai Gilgeous-Alexander 40.
+- **Elsewhere**: Milwaukee lost at home to Atlanta 128-111; Nickeil Alexander-Walker scored 32 for the Hawks.
+- **Today**: 76ers at Bucks, 8:00p, Milwaukee 16% to win. No games for the Knicks, Timberwolves or Heat.
 
 ---
-_Recap: qwen/qwen4-35b-a3b, 2 steps, 0 drafts rejected, $0.0002_
+_Recap: qwen/qwen4-35b-a3b, 1 steps, 0 drafts rejected, $0.0002_
